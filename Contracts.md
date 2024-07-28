@@ -94,6 +94,34 @@ function getTopCandidates(uint256 size) external view returns (uint256[] memory)
 - returns candidates (encoded as uint256) in array sorted descending by the score.
 
 
+```solidity
+struct CandidateExternal {
+    uint256 id;
+    int256 score;
+    address author;
+}
+
+function getTopCandidatesInfo(uint256 size) external view returns (CandidateExternal[] memory);
+```
+
+- returns candidates as CandidateExternal struct array
+  - id - word encoded as uint256
+  - score - score of the candidate
+  - author - address of the account that added that candidate
+
+
+```solidity
+function isCandidateExist(uint256 id) external view returns (bool);
+```
+- returns true if candidate is inside the Candidates list
+
+
+```solidity
+function getCandidateListSize() external view returns (uint256);
+```
+
+- returns number of candidates inside the Candidates list 
+
 
 
 
