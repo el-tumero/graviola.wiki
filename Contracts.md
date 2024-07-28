@@ -19,7 +19,7 @@
   - adds metadata for tokens
 
 
-## Outside flow:
+## Outside flow
 
 <img width="406" alt="outside flow" src="https://github.com/el-tumero/graviola/assets/73755148/718ea274-6fbf-4537-a224-4409e2844392">
 
