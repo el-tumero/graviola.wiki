@@ -35,12 +35,19 @@ It's special module for voting on words (candidates). Voting power is determined
 
 NOTE: candidate is a word written in lower case letters (a-z), max 32 chars, encoded as uint256 (as in contracts/src/utils/BytesConverter.sol)
 
-## Write functions:
+Important:
+
+Candidates list is limited to 100 candidates. Candidates collection has unlimited size. Candidates that are in list are also in collection.
+Candidates list is sorted list.
+
+![candidates-diagram](https://github.com/user-attachments/assets/373b3ac4-f6ff-4a12-a180-e5c9fd6795df)
+
+## Write functions
 
 ```solidity
 function addCandidate(uint256 word) external;
 ```
-- adds candidate to the candidates collection
+- adds candidate to the candidates collection or list
 
 
 ```solidity
@@ -64,4 +71,29 @@ function undoVoteCandidate(uint256 word) external;
 ```solidity
 function promoteCandidate(uint256 word) external;
 ```
-Candidates list is limited to 100 candidates. Candidates collection has unlimited size. This function was created for case when candidate in the list has less votes then some candidate outside the list  
+
+This function was created for case when candidate in the list has less votes then some candidate outside the list.
+- adds candidate to the list and removes candidate with smaller score.
+
+### Seasons logic (not implemented yet)
+```solidity
+function getCurrentVotingId() external view returns (uint256);
+function getVotingState(uint256 votingId) external view returns (VotingState); 
+```
+
+## Read functions
+```solidity
+function getCandidateScore(uint256 word) external view returns (uint256);
+```
+- returns candidate score
+
+
+```solidity
+function getTopCandidates(uint256 size) external view returns (uint256[] memory);
+```
+- returns candidates (encoded as uint256) in array sorted descending by the score.
+
+
+
+
+
