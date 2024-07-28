@@ -28,3 +28,24 @@
 
 - Onchain AI Oracle (ORA.io)
   - adds a cid of an image generated from prompt provided by the generation algorithm
+
+# Graviola Seasons Governor
+
+It's special module for voting on words (candidates). Voting power is determined based on the amount of owned tokens during snapshot (ERC20Votes).
+
+NOTE: candidate is a word written in lower case letters (a-z), max 32 chars, encoded as uint256 (as in contracts/src/utils/BytesConverter.sol)
+
+## Write functions:
+
+```solidity
+function addCandidate(uint256 word) external
+```
+
+- adds candidate to the candidates collection
+
+```solidity
+function upvoteCandidate(uint256 word) external
+```
+
+
+```
