@@ -75,12 +75,6 @@ function promoteCandidate(uint256 word) external;
 This function was created for case when candidate in the list has less votes then some candidate outside the list.
 - adds candidate to the list and removes candidate with smaller score.
 
-### Seasons logic (not implemented yet)
-```solidity
-function getCurrentVotingId() external view returns (uint256);
-function getVotingState(uint256 votingId) external view returns (VotingState); 
-```
-
 ## Read functions
 ```solidity
 function getCandidateScore(uint256 word) external view returns (uint256);
@@ -121,6 +115,12 @@ function getCandidateListSize() external view returns (uint256);
 ```
 
 - returns number of candidates inside the Candidates list 
+
+### Seasons logic (not implemented yet)
+```solidity
+function getCurrentVotingId() external view returns (uint256);
+function getVotingState(uint256 votingId) external view returns (VotingState); 
+```
 
 
 
