@@ -18,4 +18,4 @@ const { connectWallet, graviola, seasonsGovernor } = useWallet()
 - seasonsGovernor - typechain + ethers.js wrapper for graviola seasons governor contract
 
 NOTE:
-useWeb3() can be treated as global - performed actions have global influence, there is no need for creating special contexts for storing returned values
+useWallet() can be treated as global - performed actions have global influence, there is no need for creating special contexts for storing returned values
