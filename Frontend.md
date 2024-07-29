@@ -10,7 +10,7 @@
 
 ## Sample usage
 ```ts
-const { connectWallet, graviola, seasonsGovernor } = useWeb3()
+const { connectWallet, graviola, seasonsGovernor } = useWallet()
 ```
 
 - connectWallet method - setup connection with blockchain and contracts
